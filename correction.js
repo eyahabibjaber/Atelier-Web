@@ -18,6 +18,7 @@ const reponsesCorrectes = [
 const formulaire = document.getElementById("qcm-form");
 const boutonCorriger = document.getElementById("btn-corriger");
 const divResultat = document.getElementById("divResultat");
+const listDivQuestion = document.getElementsByClassName("question");
 
 /* Declencher la correction au clic sur Corriger */
 boutonCorriger.addEventListener("click", corrigerQCM)
@@ -47,13 +48,21 @@ function corrigerQCM() {
                 if (reponse[h] != reponsesCorrectes[i - 1][h]) reponseOk = false
 
         // si la reponse et correte donner deux point
-        if (reponseOk) score = score + 2
+        if (reponseOk) {
+            score = score + 2
+            listDivQuestion[i - 1].classList.remove("echec")
+            listDivQuestion[i - 1].classList.add("success")
+        }
+        else {
+            listDivQuestion[i - 1].classList.remove("success")
+            listDivQuestion[i - 1].classList.add("echec")
+
+        }
+
 
 
     }
-    alert(score)
-
-
+    divResultat.innerHTML = "votre score est " + score + "/20"
 }
 
 

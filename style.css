@@ -50,3 +50,21 @@ h1 {
   cursor: pointer;
   border-radius: 5px;
 }
+
+/* Zone d'affichage du resultat */
+#divResultat {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 25px;
+}
+
+/* Score superieur ou egal a 10 */
+.success {
+  background-color: green;
+}
+
+/* Score inferieur a 10 */
+.echec {
+  background-color: red;
+}
