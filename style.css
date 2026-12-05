@@ -1,0 +1,52 @@
+/* Mise en forme generale de la page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f8;
+  margin: 0;
+  padding: 20px;
+}
+
+/* le div qui contient la page */
+.container {
+  max-width: 800px;
+  margin: auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+/* Titre principal */
+h1 {
+  text-align: center;
+  color: #24476b;
+}
+
+/* Description */
+.description {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* le div contenant une question */
+.question {
+  border: 1px solid #555;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background-color: #ddd;
+}
+
+/* Titre de chaque question */
+.question h3 {
+  color: #24476b;
+}
+
+/* Propositions de reponses */
+.question label {
+  display: block;
+  padding: 10px;
+  margin: 5px 0;
+  cursor: pointer;
+  border-radius: 5px;
+}
